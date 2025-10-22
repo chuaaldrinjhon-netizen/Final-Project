@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+    
+    <a class="logo" href="#">
+      <img src="Logo.jpg" alt="Site Logo" width="40" height="40">
+      </a>
+    
+    <button class="mobile-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact" class="btn-outline">Contact</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+   
+   
+  <canvas id="animated-bg"></canvas>
+
+
+<section id="home" class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <h1>Hi, I’m <span>Aldrein John Chua</span></h1>
+      <p>Frontend developer & designer crafting clean, accessible web experiences.</p>
+    </div>
+    <div class="hero-image">
+      <img src="pic.jpg" alt="" />
+    </div>
+  </div>
+</section>
+
+
+<section id="about" class="about-section">
+  <div class="container about-card">
+    
+    <div class="about-image">
+      <img src="pic1.jpg" alt="Profile Photo">
+    </div>
+
+    <div class="about-content">
+      <h2>About</h2>
+      <p>
+          I’m an aspiring front-end developer passionate about crafting clean, responsive, and user-friendly websites. 
+          As a student of web development, I love turning ideas into interactive digital experiences while constantly learning new technologies.
+      </p>
+      <p>
+          My goal is to build websites that are not only visually appealing but also accessible and efficient. 
+          I’m particularly interested in UI/UX design and how thoughtful design can improve user engagement and satisfaction.
+      </p>
+  </div>
+</section>
+
+
+<section id="skills" class="skills">
+  <div class="container">
+    <h2>Skills</h2>
+    <div class="card-grid">
+      <div class="card animate-left">
+        <img src="HTML.jpg" alt="HTML Icon">
+        <h3>HTML</h3>
+        <p>Semantic structure and clean markup for accessible web development.</p>
+        <a href="#" class="btn-view">Learn More</a>
+      </div>
+      <div class="card">
+        <img src="css.jpg" alt="CSS Icon">
+        <h3>CSS</h3>
+        <p>Responsive and visually appealing layouts using modern CSS techniques.</p>
+        <a href="#" class="btn-view">Learn More</a>
+      </div>
+      <div class="card animate-right">
+        <img src="js.webp" alt="Java Icon">
+        <h3>Java</h3>
+        <p>Building backend logic, object-oriented programming, and Java applications.</p>
+        <a href="#" class="btn-view">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section id="projects" class="projects">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="card-grid">
+      
+      <div class="card">
+        <img src="pr1.png" alt="Barangay Management System">
+        <h3>Barangay Management System</h3>
+        <p>A digital system designed to manage resident records, issue barangay clearances, and track community reports efficiently.</p>
+        <a href="#" class="btn-view">View Project</a>
+      </div>
+      
+      <div class="card">
+        <img src="pr2.jpg" alt="Online Voting System">
+        <h3>Online Voting System</h3>
+        <p>An electronic voting platform developed to ensure secure, transparent, and accessible voting during student or local elections.</p>
+        <a href="#" class="btn-view">View Project</a>
+      </div>
+      
+      <div class="card">
+        <img src="pr3.webp" alt="Disaster Response Tracker">
+        <h3>Disaster Response Tracker</h3>
+        <p>A web-based tool for local government units to monitor, respond, and report disaster-related events like typhoons or fires in real time.</p>
+        <a href="#" class="btn-view">View Project</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section id="testimonials">
+    <div class="container">
+      <h2>Testimonials</h2>
+      <div class="testimonial-slider">
+        <div class="testimonial-track">
+          <div class="testimonial">"Aldrein showed great dedication and attention to detail in every project we worked on." – Lorenz Borres, Project Manager</div>
+          <div class="testimonial">"Very professional, easy to work with, and always delivers beyond expectations." – Ronald Cruz, Client</div>
+          <div class="testimonial">"Impressive adaptability — learned new tools quickly and applied them effectively." – Daniell Talidong, Team Lead</div>
+          <div class="testimonial">"Great communicator and collaborator, made the whole process smooth and enjoyable." – Jane Cruz, Designer</div>
+          <div class="testimonial">"Aldrein showed great dedication and attention to detail in every project we worked on." – Lorenz Borres, Project Manager</div>
+          <div class="testimonial">"Very professional, easy to work with, and always delivers beyond expectations." – Ronald Cruz, Client</div>
+          <div class="testimonial">"Impressive adaptability — learned new tools quickly and applied them effectively." – Daniell Talidong, Team Lead</div>
+          <div class="testimonial">"Great communicator and collaborator, made the whole process smooth and enjoyable." – Jane Cruz, Designer</div>
+        </div>
+      </div>
+    </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <h3>Contact</h3>
+      <p>For commissions and project inquiries, please email:</p>
+      <a href="mailto:chua.aldrinjhon@gmail.com" class="email-link">
+        chua.aldrinjhon@gmail.com
+      </a>
+      <p>or send a message using this form</p>
+    </div>
+
+    <div class="contact-form-box">
+      <h3>Send a Message</h3>
+      <form class="contact-form">
+        <div class="form-row">
+          <input type="text" placeholder="First Name" required>
+          <input type="text" placeholder="Last Name" required>
+        </div>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Write a message" rows="4" required></textarea>
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span>Aldrein John Chua — Built with ♥</p>
+      <nav class="socials">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+      </nav>
+    </div>
+  </footer>
+
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.mobile-toggle');
+    const nav = document.querySelector('.main-nav');
+    toggle && toggle.addEventListener('click', () => nav.classList.toggle('open'));
+</script>
+<script>
+const canvas = document.getElementById('animated-bg');
+const ctx = canvas.getContext('2d');
+let particlesArray = [];
+
+function resizeCanvas() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+window.addEventListener('resize', resizeCanvas);
+resizeCanvas();
+
+class Particle {
+  constructor() {
+    this.x = Math.random() * canvas.width;
+    this.y = Math.random() * canvas.height;
+    this.size = Math.random() * 3 + 1;
+    this.speedX = (Math.random() - 0.5) * 1.5;
+    this.speedY = (Math.random() - 0.5) * 1.5;
+    this.color = 'rgba(255,255,255,0.8)';
+  }
+  update() {
+    this.x += this.speedX;
+    this.y += this.speedY;
+    if(this.x > canvas.width) this.x = 0;
+    if(this.x < 0) this.x = canvas.width;
+    if(this.y > canvas.height) this.y = 0;
+    if(this.y < 0) this.y = canvas.height;
+  }
+  draw() {
+    ctx.fillStyle = this.color;
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fill();
+  }
+}
+
+function connectParticles() {
+  for(let a = 0; a < particlesArray.length; a++){
+    for(let b = a; b < particlesArray.length; b++){
+      let dx = particlesArray[a].x - particlesArray[b].x;
+      let dy = particlesArray[a].y - particlesArray[b].y;
+      let distance = Math.sqrt(dx*dx + dy*dy);
+      if(distance < 120){
+        ctx.strokeStyle = 'rgba(255,255,255,' + (1 - distance/120) + ')';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
+        ctx.lineTo(particlesArray[b].x, particlesArray[b].y);
+        ctx.stroke();
+      }
+    }
+  }
+}
+
+function initParticles(count) {
+  particlesArray = [];
+  for(let i = 0; i < count; i++){
+    particlesArray.push(new Particle());
+  }
+}
+initParticles(120);
+
+function animate() {
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  particlesArray.forEach(p => { p.update(); p.draw(); });
+  connectParticles();
+  requestAnimationFrame(animate);
+}
+animate();
+</script>
+</body>
+</html>
